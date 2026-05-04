@@ -1,0 +1,5 @@
+nombre = input("Introduce un nombre")
+print("saludos" +  nombre)
+numero1 = int(input("Dime un número"))
+numero2 = int(input("Dime otro número"))
+print(numero1 + numero2)
